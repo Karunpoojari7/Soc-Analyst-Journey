@@ -1,0 +1,8 @@
+{"time":"2026-11-29T10:00:00Z","event":"login_success","user":"developer01","ip":"192.0.2.15"}
+{"time":"2026-11-29T10:02:00Z","event":"token_created","user":"developer01","ip":"192.0.2.15","token":"ghp_SIMULATED_001"}
+{"time":"2026-11-29T10:05:00Z","event":"repository_clone","user":"developer01","ip":"192.0.2.15","repository":"internal-api"}
+{"time":"2026-11-29T10:15:00Z","event":"token_used","user":"developer01","ip":"198.51.100.44","token":"ghp_SIMULATED_001"}
+{"time":"2026-11-29T10:16:00Z","event":"repository_clone","user":"developer01","ip":"198.51.100.44","repository":"internal-api"}
+{"time":"2026-11-29T10:18:00Z","event":"branch_protection_changed","user":"developer01","ip":"198.51.100.44","repository":"internal-api"}
+{"time":"2026-11-29T10:20:00Z","event":"workflow_modified","user":"developer01","ip":"198.51.100.44","repository":"internal-api"}
+{"time":"2026-11-29T10:25:00Z","event":"normal_login","user":"analyst01","ip":"192.0.2.20"}
