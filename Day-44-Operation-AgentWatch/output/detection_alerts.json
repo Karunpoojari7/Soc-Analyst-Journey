@@ -1,0 +1,110 @@
+[
+  {
+    "rule_id": "AGW-001",
+    "severity": "MEDIUM",
+    "title": "Repeated authentication failures",
+    "timestamp": "2026-11-30T09:15:00Z",
+    "source_ip": "203.0.113.77",
+    "identity": "svc-ai-ops-01",
+    "evidence": {
+      "timestamp": "2026-11-30T09:15:00Z",
+      "user": "svc-ai-ops-01",
+      "source_ip": "203.0.113.77",
+      "event": "login_failure",
+      "mfa": false,
+      "user_agent": "python-requests/2.31"
+    },
+    "explanation": "3 failed authentication attempts observed from 203.0.113.77.",
+    "dataset": "synthetic"
+  },
+  {
+    "rule_id": "AGW-002",
+    "severity": "HIGH",
+    "title": "Successful authentication without MFA",
+    "timestamp": "2026-11-30T09:17:00Z",
+    "source_ip": "203.0.113.77",
+    "identity": "svc-ai-ops-01",
+    "evidence": {
+      "timestamp": "2026-11-30T09:17:00Z",
+      "user": "svc-ai-ops-01",
+      "source_ip": "203.0.113.77",
+      "event": "login_success",
+      "mfa": false,
+      "user_agent": "python-requests/2.31"
+    },
+    "explanation": "A successful login occurred without MFA verification.",
+    "dataset": "synthetic"
+  },
+  {
+    "rule_id": "AGW-003",
+    "severity": "HIGH",
+    "title": "AI agent reconnaissance activity",
+    "timestamp": "2026-11-30T09:18:00Z",
+    "source_ip": "203.0.113.77",
+    "identity": "svc-ai-ops-01",
+    "evidence": {
+      "timestamp": "2026-11-30T09:18:00Z",
+      "agent": "svc-ai-ops-01",
+      "source_ip": "203.0.113.77",
+      "action": "list_users",
+      "resource": "identity-service",
+      "result": "success"
+    },
+    "explanation": "Agent performed potentially sensitive action: list_users.",
+    "dataset": "synthetic"
+  },
+  {
+    "rule_id": "AGW-003",
+    "severity": "HIGH",
+    "title": "AI agent reconnaissance activity",
+    "timestamp": "2026-11-30T09:20:00Z",
+    "source_ip": "203.0.113.77",
+    "identity": "svc-ai-ops-01",
+    "evidence": {
+      "timestamp": "2026-11-30T09:20:00Z",
+      "agent": "svc-ai-ops-01",
+      "source_ip": "203.0.113.77",
+      "action": "enumerate_roles",
+      "resource": "iam",
+      "result": "success"
+    },
+    "explanation": "Agent performed potentially sensitive action: enumerate_roles.",
+    "dataset": "synthetic"
+  },
+  {
+    "rule_id": "AGW-004",
+    "severity": "CRITICAL",
+    "title": "Privileged Kubernetes pod creation",
+    "timestamp": "2026-11-30T09:22:00Z",
+    "source_ip": "203.0.113.77",
+    "identity": "svc-ai-ops-01",
+    "evidence": {
+      "timestamp": "2026-11-30T09:22:00Z",
+      "agent": "svc-ai-ops-01",
+      "source_ip": "203.0.113.77",
+      "action": "create_privileged_pod",
+      "resource": "kubernetes-production",
+      "result": "success"
+    },
+    "explanation": "Agent successfully created a privileged pod in the Kubernetes environment.",
+    "dataset": "synthetic"
+  },
+  {
+    "rule_id": "AGW-005",
+    "severity": "CRITICAL",
+    "title": "CI/CD secrets access",
+    "timestamp": "2026-11-30T09:24:00Z",
+    "source_ip": "203.0.113.77",
+    "identity": "svc-ai-ops-01",
+    "evidence": {
+      "timestamp": "2026-11-30T09:24:00Z",
+      "agent": "svc-ai-ops-01",
+      "source_ip": "203.0.113.77",
+      "action": "read_ci_secrets",
+      "resource": "jenkins",
+      "result": "success"
+    },
+    "explanation": "Agent accessed sensitive CI/CD secrets.",
+    "dataset": "synthetic"
+  }
+]
