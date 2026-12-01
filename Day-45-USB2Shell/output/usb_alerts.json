@@ -1,0 +1,43 @@
+{
+  "events_analyzed": 6,
+  "alerts_generated": 5,
+  "alerts": [
+    {
+      "rule_id": "USB-001",
+      "severity": "MEDIUM",
+      "event_id": "USB-003",
+      "reason": "USB device ID is not in the lab allow-list",
+      "port": "1-10"
+    },
+    {
+      "rule_id": "USB-001",
+      "severity": "MEDIUM",
+      "event_id": "USB-004",
+      "reason": "USB device ID is not in the lab allow-list",
+      "port": "2-3"
+    },
+    {
+      "rule_id": "USB-003",
+      "severity": "MEDIUM",
+      "event_id": "USB-004",
+      "reason": "Composite USB device has an unidentified driver",
+      "port": "2-3"
+    },
+    {
+      "rule_id": "USB-001",
+      "severity": "MEDIUM",
+      "event_id": "USB-006",
+      "reason": "USB device ID is not in the lab allow-list",
+      "port": "1-10"
+    },
+    {
+      "rule_id": "USB-004",
+      "severity": "MEDIUM",
+      "event_id": null,
+      "reason": "Repeated USB connection activity observed on one port",
+      "port": "1-10",
+      "add_events": 3,
+      "remove_events": 2
+    }
+  ]
+}
