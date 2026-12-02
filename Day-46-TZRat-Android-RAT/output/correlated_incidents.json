@@ -1,0 +1,30 @@
+{
+  "incidents_generated": 1,
+  "incidents": [
+    {
+      "incident_id": "TZR-ANDROID-LAB-02-001",
+      "device_id": "ANDROID-LAB-02",
+      "severity": "HIGH",
+      "alert_count": 6,
+      "start_time": "2026-12-02T09:00:00Z",
+      "end_time": "2026-12-02T09:10:00Z",
+      "rule_ids": [
+        "TZR-001",
+        "TZR-002",
+        "TZR-003",
+        "TZR-004",
+        "TZR-005",
+        "TZR-006"
+      ],
+      "event_ids": [
+        "AND-101",
+        "AND-102",
+        "AND-103",
+        "AND-104",
+        "AND-105",
+        "AND-106"
+      ],
+      "assessment": "Multiple suspicious Android behaviours correlated. Requires analyst investigation."
+    }
+  ]
+}
