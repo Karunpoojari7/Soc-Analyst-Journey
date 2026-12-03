@@ -1,0 +1,8 @@
+{"event_id": "OT-001", "timestamp": "2026-12-03T09:00:00Z", "event_type": "remote_connection", "asset_id": "PLC-WATER-01", "source_ip": "198.51.100.25", "identity": "unknown", "approved": false, "synthetic": true}
+{"event_id": "OT-002", "timestamp": "2026-12-03T09:03:00Z", "event_type": "engineering_login", "asset_id": "ENG-WS-01", "source_ip": "198.51.100.25", "identity": "unknown", "maintenance_window": false, "synthetic": true}
+{"event_id": "OT-003", "timestamp": "2026-12-03T09:07:00Z", "event_type": "plc_project_change", "asset_id": "PLC-WATER-01", "action": "logic_modified", "change_authorized": false, "synthetic": true}
+{"event_id": "OT-004", "timestamp": "2026-12-03T09:10:00Z", "event_type": "hmi_value_change", "asset_id": "HMI-WATER-01", "parameter": "pump_pressure", "change_authorized": false, "synthetic": true}
+{"event_id": "OT-005", "timestamp": "2026-12-03T10:00:00Z", "event_type": "remote_connection", "asset_id": "PLC-WATER-02", "source_ip": "10.10.5.20", "identity": "maintenance_engineer", "approved": true, "synthetic": true}
+{"event_id": "OT-006", "timestamp": "2026-12-03T10:05:00Z", "event_type": "engineering_login", "asset_id": "ENG-WS-02", "source_ip": "10.10.5.20", "identity": "maintenance_engineer", "maintenance_window": true, "synthetic": true}
+{"event_id": "OT-007", "timestamp": "2026-12-03T10:10:00Z", "event_type": "plc_project_change", "asset_id": "PLC-WATER-02", "action": "logic_modified", "change_authorized": true, "change_ticket": "CHG-2041", "synthetic": true}
+{"event_id": "OT-008", "timestamp": "2026-12-03T10:15:00Z", "event_type": "hmi_value_change", "asset_id": "HMI-WATER-02", "parameter": "pump_pressure", "change_authorized": true, "change_ticket": "CHG-2041", "synthetic": true}

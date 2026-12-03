@@ -1,0 +1,43 @@
+{
+  "event_count": 8,
+  "alert_count": 4,
+  "alerts": [
+    {
+      "rule_id": "OT-001",
+      "severity": "HIGH",
+      "description": "Unapproved remote connection to OT asset",
+      "event_id": "OT-001",
+      "asset_id": "PLC-WATER-01",
+      "timestamp": "2026-12-03T09:00:00Z",
+      "synthetic": true
+    },
+    {
+      "rule_id": "OT-002",
+      "severity": "HIGH",
+      "description": "Engineering login outside maintenance window",
+      "event_id": "OT-002",
+      "asset_id": "ENG-WS-01",
+      "timestamp": "2026-12-03T09:03:00Z",
+      "synthetic": true
+    },
+    {
+      "rule_id": "OT-003",
+      "severity": "CRITICAL",
+      "description": "Unauthorized PLC project logic change",
+      "event_id": "OT-003",
+      "asset_id": "PLC-WATER-01",
+      "timestamp": "2026-12-03T09:07:00Z",
+      "synthetic": true
+    },
+    {
+      "rule_id": "OT-004",
+      "severity": "HIGH",
+      "description": "Unauthorized HMI value change",
+      "event_id": "OT-004",
+      "asset_id": "HMI-WATER-01",
+      "timestamp": "2026-12-03T09:10:00Z",
+      "synthetic": true
+    }
+  ],
+  "synthetic": true
+}
