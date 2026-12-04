@@ -1,0 +1,9 @@
+Day 48 commit plan — exactly two files per commit. Copy into `~/soc-analyst-journey-git/Day-48-Operation-IPv6-Shadow`. Inspect `git status --short`, `git branch --show-current`, `git log -5 --oneline`. Stage exact paths only; never use `git add .` or `git add -A`.
+
+1. README.md + scripts/simulate_conntrack_mismatch.py — `Day 48: add IPv6 conntrack mismatch simulation`
+2. tests/test_simulation.py + data/scenario.json — `Day 48: add simulation tests and scenario data`
+3. detections/analyst-checklist.md + investigation/technical-notes.md — `Day 48: document defensive checks and vulnerability mechanics`
+4. reports/day-48-lab-report.md + output/simulation_result.json — `Day 48: add lab report and simulation results`
+5. evidence/sha256-manifest.txt + GIT-COMMIT-PLAN.txt — `Day 48: add evidence hashes and commit plan`
+
+For each pair: `git add Day-48-Operation-IPv6-Shadow/<file1> Day-48-Operation-IPv6-Shadow/<file2>`; review `git diff --cached --name-only`; then commit with the listed message. Verify branch and remote state before `git push origin main`. Never force-push.
