@@ -1,0 +1,25 @@
+{
+  "lab": "Day 48 - Operation IPv6 Shadow",
+  "cve": "CVE-2026-139281",
+  "mode": "abstract simulation; no network traffic generated",
+  "vulnerable_model": {
+    "full_offset": 260,
+    "stored_offset": 4,
+    "conntrack_port": 53,
+    "receiver_port": 9999,
+    "firewall_decision": "ALLOW",
+    "receiver_policy": "BLOCK",
+    "interpretations_match": false,
+    "synthetic": true
+  },
+  "fixed_model": {
+    "full_offset": 260,
+    "stored_offset": 260,
+    "conntrack_port": 9999,
+    "receiver_port": 9999,
+    "firewall_decision": "BLOCK",
+    "receiver_policy": "BLOCK",
+    "interpretations_match": true,
+    "synthetic": true
+  }
+}
