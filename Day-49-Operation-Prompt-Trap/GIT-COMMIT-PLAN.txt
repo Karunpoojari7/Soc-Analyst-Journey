@@ -1,0 +1,11 @@
+Day 49 Git plan — exactly two files per commit (10 files / 5 commits).
+
+Copy this folder to `~/soc-analyst-journey-git/Day-49-Operation-Prompt-Trap`. Inspect `git status --short`, `git branch --show-current`, and `git log -5 --oneline`. Stage exact paths only; never use `git add .` or `git add -A`.
+
+1. README.md + scripts/analyze_tool_response.py — `Day 49: add tool-output prompt injection analyzer`
+2. data/synthetic_api_response.json + tests/test_analyzer.py — `Day 49: add synthetic prompt trap fixture and tests`
+3. detections/prompt-injection-rules.md + investigation/analyst-notes.md — `Day 49: document AI tool-output detection and triage`
+4. reports/final-lab-report.md + output/analysis.json — `Day 49: add prompt trap analysis report and output`
+5. evidence/sha256-manifest.txt + GIT-COMMIT-PLAN.txt — `Day 49: add evidence hashes and commit plan`
+
+For each pair: `git add Day-49-Operation-Prompt-Trap/<file1> Day-49-Operation-Prompt-Trap/<file2>`; review `git diff --cached --name-only`; then commit. Verify branch and remote before push. Never force-push.
