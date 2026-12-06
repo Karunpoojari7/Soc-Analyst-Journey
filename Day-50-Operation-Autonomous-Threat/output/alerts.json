@@ -1,0 +1,80 @@
+{
+  "lab": "Day 50 - Operation Autonomous Threat",
+  "input_event_count": 25,
+  "alert_count": 8,
+  "alerts": [
+    {
+      "rule_id": "RECONNAISSANCE_BURST",
+      "severity": "MEDIUM",
+      "source_ip": "198.51.100.23",
+      "event_count": 8,
+      "unique_targets": 8,
+      "description": "High-volume service discovery",
+      "evidence": "Synthetic event-count threshold exceeded"
+    },
+    {
+      "rule_id": "API_ENUMERATION",
+      "severity": "HIGH",
+      "source_ip": "198.51.100.23",
+      "event_count": 6,
+      "unique_targets": 6,
+      "description": "Repeated API queries",
+      "evidence": "Synthetic event-count threshold exceeded"
+    },
+    {
+      "rule_id": "RAPID_ACCOUNT_CREATION",
+      "severity": "HIGH",
+      "source_ip": "198.51.100.23",
+      "event_count": 4,
+      "unique_targets": 4,
+      "description": "Multiple accounts created rapidly",
+      "evidence": "Synthetic event-count threshold exceeded"
+    },
+    {
+      "rule_id": "POSSIBLE_PASSWORD_SPRAY",
+      "severity": "HIGH",
+      "source_ip": "203.0.113.77",
+      "event_count": 6,
+      "unique_targets": 6,
+      "description": "Login failures across multiple accounts",
+      "evidence": "Synthetic event-count threshold exceeded"
+    },
+    {
+      "rule_id": "SUSPICIOUS_AGENT_INDICATOR",
+      "severity": "MEDIUM",
+      "source_ip": "198.51.100.23",
+      "event_count": 1,
+      "unique_targets": 1,
+      "description": "ARTEX-like string observed in user-agent or account field",
+      "evidence": "Indicator requires validation; not proof of malicious activity"
+    },
+    {
+      "rule_id": "SUSPICIOUS_AGENT_INDICATOR",
+      "severity": "MEDIUM",
+      "source_ip": "198.51.100.23",
+      "event_count": 1,
+      "unique_targets": 1,
+      "description": "ARTEX-like string observed in user-agent or account field",
+      "evidence": "Indicator requires validation; not proof of malicious activity"
+    },
+    {
+      "rule_id": "SUSPICIOUS_AGENT_INDICATOR",
+      "severity": "MEDIUM",
+      "source_ip": "198.51.100.23",
+      "event_count": 1,
+      "unique_targets": 1,
+      "description": "ARTEX-like string observed in user-agent or account field",
+      "evidence": "Indicator requires validation; not proof of malicious activity"
+    },
+    {
+      "rule_id": "SUSPICIOUS_AGENT_INDICATOR",
+      "severity": "MEDIUM",
+      "source_ip": "198.51.100.23",
+      "event_count": 1,
+      "unique_targets": 1,
+      "description": "ARTEX-like string observed in user-agent or account field",
+      "evidence": "Indicator requires validation; not proof of malicious activity"
+    }
+  ],
+  "disclaimer": "Synthetic data only; alerts are leads for analyst validation."
+}
