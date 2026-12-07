@@ -1,0 +1,82 @@
+[
+  {
+    "timestamp": "2026-12-07T09:00:00Z",
+    "source_ip": "198.51.100.10",
+    "endpoint": "/api/v1/projects",
+    "identity": "user:analyst01",
+    "authenticated": true,
+    "authorized": true,
+    "action": "read",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-12-07T09:01:00Z",
+    "source_ip": "203.0.113.50",
+    "endpoint": "/api/v1/projects",
+    "identity": null,
+    "authenticated": false,
+    "authorized": false,
+    "action": "read",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-12-07T09:01:15Z",
+    "source_ip": "203.0.113.50",
+    "endpoint": "/api/v1/workloads",
+    "identity": null,
+    "authenticated": false,
+    "authorized": false,
+    "action": "list",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-12-07T09:02:00Z",
+    "source_ip": "203.0.113.50",
+    "endpoint": "/api/v1/admin/users",
+    "identity": "user:guest",
+    "authenticated": true,
+    "authorized": false,
+    "action": "admin_list",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-12-07T09:02:30Z",
+    "source_ip": "203.0.113.50",
+    "endpoint": "/api/v1/admin/config",
+    "identity": "user:guest",
+    "authenticated": true,
+    "authorized": false,
+    "action": "admin_update",
+    "status": 200
+  },
+  {
+    "timestamp": "2026-12-07T09:03:00Z",
+    "source_ip": "203.0.113.50",
+    "endpoint": "/api/v1/models",
+    "identity": null,
+    "authenticated": false,
+    "authorized": false,
+    "action": "read",
+    "status": 401
+  },
+  {
+    "timestamp": "2026-12-07T09:03:10Z",
+    "source_ip": "203.0.113.50",
+    "endpoint": "/api/v1/models",
+    "identity": null,
+    "authenticated": false,
+    "authorized": false,
+    "action": "read",
+    "status": 403
+  },
+  {
+    "timestamp": "2026-12-07T09:04:00Z",
+    "source_ip": "192.0.2.25",
+    "endpoint": "/api/v1/models",
+    "identity": "user:mlops01",
+    "authenticated": true,
+    "authorized": true,
+    "action": "read",
+    "status": 200
+  }
+]
