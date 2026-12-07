@@ -1,0 +1,13 @@
+Day 51 — 5 commits, exactly 2 files per commit.
+Run from ~/soc-analyst-journey-git. Stage only exact paths; never use git add .
+
+1) README.md + scripts/analyze_api_logs.py
+   Day 51: add Apache Submarine API log analyzer
+2) data/synthetic_api_events.json + tests/test_analyzer.py
+   Day 51: add synthetic API events and detection tests
+3) detections/detection-rules.md + investigation/analyst-notes.md
+   Day 51: document API access detections and investigation
+4) reports/lab-report.md + output/alerts.json
+   Day 51: add Submarine vulnerability lab report and alerts
+5) output/test-summary.txt + evidence/sha256-manifest.txt
+   Day 51: add test results and evidence hashes
