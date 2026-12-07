@@ -1,0 +1,57 @@
+{
+  "lab": "Day 51 - Operation Submarine Lockdown",
+  "events_analyzed": 8,
+  "alerts_generated": 7,
+  "alerts": [
+    {
+      "rule_id": "UNAUTHENTICATED_SUCCESS",
+      "severity": "CRITICAL",
+      "source_ip": "203.0.113.50",
+      "endpoint": "/api/v1/projects",
+      "description": "Successful API response without authenticated identity"
+    },
+    {
+      "rule_id": "UNAUTHENTICATED_SUCCESS",
+      "severity": "CRITICAL",
+      "source_ip": "203.0.113.50",
+      "endpoint": "/api/v1/workloads",
+      "description": "Successful API response without authenticated identity"
+    },
+    {
+      "rule_id": "UNAUTHORIZED_SUCCESS",
+      "severity": "CRITICAL",
+      "source_ip": "203.0.113.50",
+      "endpoint": "/api/v1/admin/users",
+      "description": "Successful API response despite authorization denial"
+    },
+    {
+      "rule_id": "PRIVILEGED_ACTION_WITHOUT_AUTHZ",
+      "severity": "HIGH",
+      "source_ip": "203.0.113.50",
+      "endpoint": "/api/v1/admin/users",
+      "description": "Privileged API action without authorization"
+    },
+    {
+      "rule_id": "UNAUTHORIZED_SUCCESS",
+      "severity": "CRITICAL",
+      "source_ip": "203.0.113.50",
+      "endpoint": "/api/v1/admin/config",
+      "description": "Successful API response despite authorization denial"
+    },
+    {
+      "rule_id": "PRIVILEGED_ACTION_WITHOUT_AUTHZ",
+      "severity": "HIGH",
+      "source_ip": "203.0.113.50",
+      "endpoint": "/api/v1/admin/config",
+      "description": "Privileged API action without authorization"
+    },
+    {
+      "rule_id": "REPEATED_ACCESS_DENIAL",
+      "severity": "MEDIUM",
+      "source_ip": "203.0.113.50",
+      "endpoint": null,
+      "description": "2 denied requests in supplied synthetic dataset"
+    }
+  ],
+  "disclaimer": "Synthetic data; alerts are investigation leads, not proof of exploitation."
+}
