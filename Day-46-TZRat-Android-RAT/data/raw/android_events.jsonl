@@ -1,0 +1,11 @@
+{"event_id": "AND-001", "timestamp": "2026-12-02T09:00:00Z", "device_id": "ANDROID-NORMAL", "event_type": "accessibility_status", "service": "trusted_accessibility_service", "enabled": true, "source": "synthetic"}
+{"event_id": "AND-002", "timestamp": "2026-12-02T09:02:00Z", "device_id": "ANDROID-NORMAL", "event_type": "play_protect_status", "enabled": true, "source": "synthetic"}
+{"event_id": "AND-003", "timestamp": "2026-12-02T10:00:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "accessibility_status", "service": "unknown_service", "enabled": true, "source": "synthetic"}
+{"event_id": "AND-004", "timestamp": "2026-12-02T10:01:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "developer_options_status", "enabled": true, "source": "synthetic"}
+{"event_id": "AND-005", "timestamp": "2026-12-02T10:02:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "wireless_debugging_status", "enabled": true, "source": "synthetic"}
+{"event_id": "AND-006", "timestamp": "2026-12-02T10:03:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "adb_pairing", "peer_name": "tz-admin@android", "known_peer": false, "source": "synthetic"}
+{"event_id": "AND-007", "timestamp": "2026-12-02T10:04:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "adb_shell_activity", "uid": 2000, "source": "synthetic"}
+{"event_id": "AND-008", "timestamp": "2026-12-02T10:05:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "screen_stream_activity", "tool": "scrcpy", "consent_indicator": false, "source": "synthetic"}
+{"event_id": "AND-009", "timestamp": "2026-12-02T10:06:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "device_admin_status", "enabled": true, "application": "unknown_application", "source": "synthetic"}
+{"event_id": "AND-010", "timestamp": "2026-12-02T10:07:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "uninstall_interference", "blocked": true, "source": "synthetic"}
+{"event_id": "AND-011", "timestamp": "2026-12-02T10:08:00Z", "device_id": "ANDROID-SUSPECT", "event_type": "credential_access_indicator", "method": "accessibility_input_capture", "source": "synthetic"}

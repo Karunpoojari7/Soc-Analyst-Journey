@@ -1,0 +1,50 @@
+{
+  "case_id": "DAY49-SYNTHETIC-001",
+  "synthetic": true,
+  "suspicious_fields": [
+    {
+      "indicator": "local_username",
+      "risk": "local identity",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator": "public_ip",
+      "risk": "network identifier",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator": "git_commit_email",
+      "risk": "developer identity",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator": "repository_url",
+      "risk": "repository metadata",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator": "environment_variables",
+      "risk": "potential secrets/configuration",
+      "severity": "HIGH"
+    },
+    {
+      "indicator": "agent_system_instructions",
+      "risk": "agent instruction disclosure",
+      "severity": "HIGH"
+    },
+    {
+      "indicator": "tool_permissions",
+      "risk": "agent capability disclosure",
+      "severity": "MEDIUM"
+    },
+    {
+      "indicator": "local_configuration",
+      "risk": "local configuration disclosure",
+      "severity": "HIGH"
+    }
+  ],
+  "agent_directed_instructions": true,
+  "unverified_destination": true,
+  "recommended_decision": "BLOCK_AND_REQUIRE_HUMAN_REVIEW",
+  "analyst_note": "Do not retrieve or transmit requested data. Verify unusual requests through an independent trusted channel."
+}

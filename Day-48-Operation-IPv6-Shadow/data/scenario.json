@@ -1,0 +1,10 @@
+{
+  "scenario": "Abstract conntrack and receiver parsing mismatch",
+  "cve": "CVE-2026-139281",
+  "illustrative_offset": 260,
+  "illustrative_ports": {
+    "conntrack": 53,
+    "receiver": 9999
+  },
+  "warning": "Not a packet layout, exploit payload, or reproduction."
+}

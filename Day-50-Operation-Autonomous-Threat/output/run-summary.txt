@@ -1,0 +1,33 @@
+Events analyzed: 25
+Alerts generated: 8
+[MEDIUM] RECONNAISSANCE_BURST | 198.51.100.23
+[HIGH] API_ENUMERATION | 198.51.100.23
+[HIGH] RAPID_ACCOUNT_CREATION | 198.51.100.23
+[HIGH] POSSIBLE_PASSWORD_SPRAY | 203.0.113.77
+[MEDIUM] SUSPICIOUS_AGENT_INDICATOR | 198.51.100.23
+[MEDIUM] SUSPICIOUS_AGENT_INDICATOR | 198.51.100.23
+[MEDIUM] SUSPICIOUS_AGENT_INDICATOR | 198.51.100.23
+[MEDIUM] SUSPICIOUS_AGENT_INDICATOR | 198.51.100.23
+Saved: /mnt/data/Day-50-Operation-Autonomous-Threat/output/alerts.json
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_api_enumeration_detected (test_analyzer.DetectionTests.test_api_enumeration_detected) ... ok
+test_artex_string_is_only_an_indicator (test_analyzer.DetectionTests.test_artex_string_is_only_an_indicator) ... ok
+test_below_threshold_no_behavior_alert (test_analyzer.DetectionTests.test_below_threshold_no_behavior_alert) ... ok
+test_password_spray_pattern_detected (test_analyzer.DetectionTests.test_password_spray_pattern_detected) ... ok
+test_rapid_account_creation_detected (test_analyzer.DetectionTests.test_rapid_account_creation_detected) ... ok
+test_recon_burst_detected (test_analyzer.DetectionTests.test_recon_burst_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

@@ -1,0 +1,18 @@
+Day 50 commit plan — stage only these exact files.
+Keep unrelated untracked files untouched.
+Each commit contains exactly two files.
+
+1) README.md + scripts/analyze_events.py
+   Day 50: add autonomous threat behavior analyzer
+
+2) data/synthetic_events.json + tests/test_analyzer.py
+   Day 50: add synthetic events and detection tests
+
+3) detections/detection-rules.md + reports/lab-report.md
+   Day 50: document agentic threat detections and triage
+
+4) output/alerts.json + output/run-summary.txt
+   Day 50: add alert output and test run summary
+
+5) evidence/sha256-manifest.txt + GIT-COMMIT-PLAN.txt
+   Day 50: add evidence hashes and commit plan

@@ -1,0 +1,36 @@
+{
+  "dataset": "Operation Industrial Shield",
+  "classification": "SYNTHETIC TRAINING DATA",
+  "assets": [
+    {
+      "asset_id": "PLC-WATER-01",
+      "asset_type": "Programmable Logic Controller",
+      "zone": "Simulated OT zone"
+    },
+    {
+      "asset_id": "PLC-WATER-02",
+      "asset_type": "Programmable Logic Controller",
+      "zone": "Simulated OT zone"
+    },
+    {
+      "asset_id": "ENG-WS-01",
+      "asset_type": "Engineering workstation",
+      "zone": "Simulated engineering zone"
+    },
+    {
+      "asset_id": "ENG-WS-02",
+      "asset_type": "Engineering workstation",
+      "zone": "Simulated engineering zone"
+    },
+    {
+      "asset_id": "HMI-WATER-01",
+      "asset_type": "Human Machine Interface",
+      "zone": "Simulated OT zone"
+    },
+    {
+      "asset_id": "HMI-WATER-02",
+      "asset_type": "Human Machine Interface",
+      "zone": "Simulated OT zone"
+    }
+  ]
+}

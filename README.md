@@ -39,3 +39,19 @@ Hands-on cybersecurity portfolio documenting SOC fundamentals, network traffic a
 ## Disclaimer
 
 This repository is for educational and authorized defensive-security practice. Findings should not be interpreted as proof of malicious activity without supporting evidence.
+
+---
+
+## Open Source
+
+This project is licensed under the [MIT License](LICENSE).
+
+Contributions are welcome! Please read [CONTRIBUTING GUIDELINES](docs/OPEN-SOURCE-GUIDELINES.md) before submitting changes.
+
+## Security
+
+Please read our [Security Policy](SECURITY.md) before reporting vulnerabilities.
+
+## Responsible Use
+
+All labs and scripts are intended for educational and authorized defensive-security practice. Use them only in environments where you have permission.

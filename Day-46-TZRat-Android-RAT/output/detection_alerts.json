@@ -1,0 +1,70 @@
+{
+  "events_analyzed": 11,
+  "alerts_generated": 8,
+  "alerts": [
+    {
+      "rule_id": "TZ-001",
+      "severity": "HIGH",
+      "event_id": "AND-003",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:00:00Z",
+      "reason": "Unknown Accessibility service enabled"
+    },
+    {
+      "rule_id": "TZ-002",
+      "severity": "MEDIUM",
+      "event_id": "AND-005",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:02:00Z",
+      "reason": "Wireless Debugging enabled; verify whether authorized"
+    },
+    {
+      "rule_id": "TZ-003",
+      "severity": "HIGH",
+      "event_id": "AND-006",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:03:00Z",
+      "reason": "ADB pairing with an unrecognized peer"
+    },
+    {
+      "rule_id": "TZ-004",
+      "severity": "MEDIUM",
+      "event_id": "AND-007",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:04:00Z",
+      "reason": "ADB shell-user activity observed; verify context"
+    },
+    {
+      "rule_id": "TZ-005",
+      "severity": "CRITICAL",
+      "event_id": "AND-008",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:05:00Z",
+      "reason": "Screen streaming reported without expected consent indicator"
+    },
+    {
+      "rule_id": "TZ-006",
+      "severity": "HIGH",
+      "event_id": "AND-009",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:06:00Z",
+      "reason": "Unrecognized application has device administrator status"
+    },
+    {
+      "rule_id": "TZ-006",
+      "severity": "HIGH",
+      "event_id": "AND-010",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:07:00Z",
+      "reason": "Application removal interference reported"
+    },
+    {
+      "rule_id": "TZ-007",
+      "severity": "CRITICAL",
+      "event_id": "AND-011",
+      "device_id": "ANDROID-SUSPECT",
+      "timestamp": "2026-12-02T10:08:00Z",
+      "reason": "Possible Accessibility-based credential collection"
+    }
+  ]
+}

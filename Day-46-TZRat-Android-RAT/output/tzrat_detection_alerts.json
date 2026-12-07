@@ -1,0 +1,66 @@
+{
+  "events_analyzed": 9,
+  "alerts_generated": 6,
+  "alerts": [
+    {
+      "rule_id": "TZR-001",
+      "severity": "HIGH",
+      "event_id": "AND-101",
+      "timestamp": "2026-12-02T09:00:00Z",
+      "device_id": "ANDROID-LAB-02",
+      "event_type": "accessibility_service_enabled",
+      "reason": "Untrusted Accessibility service enabled",
+      "evidence_source": "synthetic"
+    },
+    {
+      "rule_id": "TZR-002",
+      "severity": "HIGH",
+      "event_id": "AND-102",
+      "timestamp": "2026-12-02T09:02:00Z",
+      "device_id": "ANDROID-LAB-02",
+      "event_type": "wireless_debugging_enabled",
+      "reason": "Wireless debugging enabled by an unknown initiator",
+      "evidence_source": "synthetic"
+    },
+    {
+      "rule_id": "TZR-003",
+      "severity": "HIGH",
+      "event_id": "AND-103",
+      "timestamp": "2026-12-02T09:04:00Z",
+      "device_id": "ANDROID-LAB-02",
+      "event_type": "adb_pairing",
+      "reason": "ADB pairing with an untrusted peer",
+      "evidence_source": "synthetic"
+    },
+    {
+      "rule_id": "TZR-004",
+      "severity": "MEDIUM",
+      "event_id": "AND-104",
+      "timestamp": "2026-12-02T09:06:00Z",
+      "device_id": "ANDROID-LAB-02",
+      "event_type": "adb_listener",
+      "reason": "Unexpected ADB listener detected",
+      "evidence_source": "synthetic"
+    },
+    {
+      "rule_id": "TZR-005",
+      "severity": "HIGH",
+      "event_id": "AND-105",
+      "timestamp": "2026-12-02T09:08:00Z",
+      "device_id": "ANDROID-LAB-02",
+      "event_type": "screen_stream_process",
+      "reason": "Screen streaming process started by an unknown initiator",
+      "evidence_source": "synthetic"
+    },
+    {
+      "rule_id": "TZR-006",
+      "severity": "HIGH",
+      "event_id": "AND-106",
+      "timestamp": "2026-12-02T09:10:00Z",
+      "device_id": "ANDROID-LAB-02",
+      "event_type": "uninstall_interference",
+      "reason": "Application uninstall interference observed",
+      "evidence_source": "synthetic"
+    }
+  ]
+}

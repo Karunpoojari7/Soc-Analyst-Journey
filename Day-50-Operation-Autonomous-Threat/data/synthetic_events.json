@@ -1,0 +1,177 @@
+[
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-1",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-2",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-3",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-4",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-5",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-6",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-7",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:00:00Z",
+    "type": "recon",
+    "src": "198.51.100.23",
+    "target": "svc-8",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:02:03Z",
+    "type": "api_query",
+    "src": "198.51.100.23",
+    "target": "/api/v1/records?page=1",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:02:06Z",
+    "type": "api_query",
+    "src": "198.51.100.23",
+    "target": "/api/v1/records?page=2",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:02:09Z",
+    "type": "api_query",
+    "src": "198.51.100.23",
+    "target": "/api/v1/records?page=3",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:02:12Z",
+    "type": "api_query",
+    "src": "198.51.100.23",
+    "target": "/api/v1/records?page=4",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:02:15Z",
+    "type": "api_query",
+    "src": "198.51.100.23",
+    "target": "/api/v1/records?page=5",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:02:18Z",
+    "type": "api_query",
+    "src": "198.51.100.23",
+    "target": "/api/v1/records?page=6",
+    "user_agent": "python-httpx/0.27"
+  },
+  {
+    "ts": "2026-12-06T10:04:02Z",
+    "type": "account_created",
+    "src": "198.51.100.23",
+    "target": "new-user-1",
+    "user_agent": "ARTEX-agent/1.0"
+  },
+  {
+    "ts": "2026-12-06T10:04:04Z",
+    "type": "account_created",
+    "src": "198.51.100.23",
+    "target": "new-user-2",
+    "user_agent": "ARTEX-agent/1.0"
+  },
+  {
+    "ts": "2026-12-06T10:04:06Z",
+    "type": "account_created",
+    "src": "198.51.100.23",
+    "target": "new-user-3",
+    "user_agent": "ARTEX-agent/1.0"
+  },
+  {
+    "ts": "2026-12-06T10:04:08Z",
+    "type": "account_created",
+    "src": "198.51.100.23",
+    "target": "new-user-4",
+    "user_agent": "ARTEX-agent/1.0"
+  },
+  {
+    "ts": "2026-12-06T10:06:02Z",
+    "type": "login_failure",
+    "src": "203.0.113.77",
+    "target": "alice",
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "ts": "2026-12-06T10:06:04Z",
+    "type": "login_failure",
+    "src": "203.0.113.77",
+    "target": "bob",
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "ts": "2026-12-06T10:06:06Z",
+    "type": "login_failure",
+    "src": "203.0.113.77",
+    "target": "charlie",
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "ts": "2026-12-06T10:06:08Z",
+    "type": "login_failure",
+    "src": "203.0.113.77",
+    "target": "david",
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "ts": "2026-12-06T10:06:10Z",
+    "type": "login_failure",
+    "src": "203.0.113.77",
+    "target": "emma",
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "ts": "2026-12-06T10:06:12Z",
+    "type": "login_failure",
+    "src": "203.0.113.77",
+    "target": "frank",
+    "user_agent": "Mozilla/5.0"
+  },
+  {
+    "ts": "2026-12-06T10:08:00Z",
+    "type": "login_success",
+    "src": "192.0.2.44",
+    "target": "analyst-test",
+    "user_agent": "Mozilla/5.0"
+  }
+]
