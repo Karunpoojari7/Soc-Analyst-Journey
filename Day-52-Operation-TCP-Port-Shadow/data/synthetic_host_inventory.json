@@ -1,0 +1,58 @@
+[
+  {
+    "asset": "lab-web-01",
+    "kernel": "6.12.120",
+    "listener": "0.0.0.0:8080",
+    "shared_local_users": true,
+    "vendor_advisory_checked": false
+  },
+  {
+    "asset": "build-runner-02",
+    "kernel": "6.6.163",
+    "listener": "0.0.0.0:9000",
+    "shared_local_users": true,
+    "vendor_advisory_checked": false
+  },
+  {
+    "asset": "dev-box-03",
+    "kernel": "6.12.121",
+    "listener": "0.0.0.0:3000",
+    "shared_local_users": true,
+    "vendor_advisory_checked": true
+  },
+  {
+    "asset": "api-node-04",
+    "kernel": "6.6.164",
+    "listener": "127.0.0.1:8081",
+    "shared_local_users": false,
+    "vendor_advisory_checked": true
+  },
+  {
+    "asset": "ci-worker-05",
+    "kernel": "6.1.193",
+    "listener": "0.0.0.0:5000",
+    "shared_local_users": true,
+    "vendor_advisory_checked": false
+  },
+  {
+    "asset": "k8s-node-06",
+    "kernel": "6.18.66",
+    "listener": "0.0.0.0:10250",
+    "shared_local_users": true,
+    "vendor_advisory_checked": false
+  },
+  {
+    "asset": "test-host-07",
+    "kernel": "7.3.7",
+    "listener": "0.0.0.0:7000",
+    "shared_local_users": true,
+    "vendor_advisory_checked": false
+  },
+  {
+    "asset": "vendor-kernel-08",
+    "kernel": "5.15.0-vendor1",
+    "listener": "0.0.0.0:8443",
+    "shared_local_users": true,
+    "vendor_advisory_checked": false
+  }
+]
