@@ -1,0 +1,109 @@
+{
+  "lab": "Day 52 - Operation TCP Port Shadow",
+  "cve": "CVE-2026-143532",
+  "hosts_analyzed": 8,
+  "priority_review": 5,
+  "vendor_verification_required": 1,
+  "results": [
+    {
+      "asset": "lab-web-01",
+      "kernel": "6.12.120",
+      "version_assessment": "BELOW_FIXED_RELEASE",
+      "listener": "0.0.0.0:8080",
+      "risk_triage": "PRIORITIZE_REVIEW",
+      "findings": [
+        "KERNEL_BELOW_PUBLISHED_FIXED_RELEASE",
+        "TCP_WILDCARD_LISTENER_PRESENT",
+        "UNTRUSTED_LOCAL_CODE_OR_USERS_POSSIBLE"
+      ],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    },
+    {
+      "asset": "build-runner-02",
+      "kernel": "6.6.163",
+      "version_assessment": "BELOW_FIXED_RELEASE",
+      "listener": "0.0.0.0:9000",
+      "risk_triage": "PRIORITIZE_REVIEW",
+      "findings": [
+        "KERNEL_BELOW_PUBLISHED_FIXED_RELEASE",
+        "TCP_WILDCARD_LISTENER_PRESENT",
+        "UNTRUSTED_LOCAL_CODE_OR_USERS_POSSIBLE"
+      ],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    },
+    {
+      "asset": "dev-box-03",
+      "kernel": "6.12.121",
+      "version_assessment": "FIXED",
+      "listener": "0.0.0.0:3000",
+      "risk_triage": "ROUTINE_REVIEW",
+      "findings": [
+        "TCP_WILDCARD_LISTENER_PRESENT",
+        "UNTRUSTED_LOCAL_CODE_OR_USERS_POSSIBLE"
+      ],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    },
+    {
+      "asset": "api-node-04",
+      "kernel": "6.6.164",
+      "version_assessment": "FIXED",
+      "listener": "127.0.0.1:8081",
+      "risk_triage": "ROUTINE_REVIEW",
+      "findings": [],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    },
+    {
+      "asset": "ci-worker-05",
+      "kernel": "6.1.193",
+      "version_assessment": "BELOW_FIXED_RELEASE",
+      "listener": "0.0.0.0:5000",
+      "risk_triage": "PRIORITIZE_REVIEW",
+      "findings": [
+        "KERNEL_BELOW_PUBLISHED_FIXED_RELEASE",
+        "TCP_WILDCARD_LISTENER_PRESENT",
+        "UNTRUSTED_LOCAL_CODE_OR_USERS_POSSIBLE"
+      ],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    },
+    {
+      "asset": "k8s-node-06",
+      "kernel": "6.18.66",
+      "version_assessment": "BELOW_FIXED_RELEASE",
+      "listener": "0.0.0.0:10250",
+      "risk_triage": "PRIORITIZE_REVIEW",
+      "findings": [
+        "KERNEL_BELOW_PUBLISHED_FIXED_RELEASE",
+        "TCP_WILDCARD_LISTENER_PRESENT",
+        "UNTRUSTED_LOCAL_CODE_OR_USERS_POSSIBLE"
+      ],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    },
+    {
+      "asset": "test-host-07",
+      "kernel": "7.3.7",
+      "version_assessment": "BELOW_FIXED_RELEASE",
+      "listener": "0.0.0.0:7000",
+      "risk_triage": "PRIORITIZE_REVIEW",
+      "findings": [
+        "KERNEL_BELOW_PUBLISHED_FIXED_RELEASE",
+        "TCP_WILDCARD_LISTENER_PRESENT",
+        "UNTRUSTED_LOCAL_CODE_OR_USERS_POSSIBLE"
+      ],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    },
+    {
+      "asset": "vendor-kernel-08",
+      "kernel": "5.15.0-vendor1",
+      "version_assessment": "UNKNOWN",
+      "listener": "0.0.0.0:8443",
+      "risk_triage": "VERIFY_WITH_VENDOR",
+      "findings": [
+        "VERIFY_DISTRIBUTION_VENDOR_ADVISORY",
+        "TCP_WILDCARD_LISTENER_PRESENT",
+        "UNTRUSTED_LOCAL_CODE_OR_USERS_POSSIBLE"
+      ],
+      "note": "Inventory triage only; not proof of exploitability or compromise."
+    }
+  ],
+  "disclaimer": "Synthetic inventory only; no sockets or network traffic used."
+}\n
