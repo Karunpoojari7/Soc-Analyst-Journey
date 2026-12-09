@@ -1,0 +1,90 @@
+[
+  {
+    "event_id": "IIS-001",
+    "host": "web-01",
+    "source_ip": "198.51.100.24",
+    "path_length": 1840,
+    "path_traversal_pattern": true,
+    "cookieless_session_marker": true,
+    "encoded_unicode_marker": true,
+    "status": 500,
+    "w3wp_child_process": "cmd.exe"
+  },
+  {
+    "event_id": "IIS-002",
+    "host": "web-01",
+    "source_ip": "198.51.100.24",
+    "path_length": 1760,
+    "path_traversal_pattern": true,
+    "cookieless_session_marker": true,
+    "encoded_unicode_marker": false,
+    "status": 500,
+    "w3wp_child_process": null
+  },
+  {
+    "event_id": "IIS-003",
+    "host": "web-02",
+    "source_ip": "203.0.113.17",
+    "path_length": 94,
+    "path_traversal_pattern": false,
+    "cookieless_session_marker": false,
+    "encoded_unicode_marker": false,
+    "status": 200,
+    "w3wp_child_process": null
+  },
+  {
+    "event_id": "IIS-004",
+    "host": "web-03",
+    "source_ip": "192.0.2.44",
+    "path_length": 2200,
+    "path_traversal_pattern": true,
+    "cookieless_session_marker": false,
+    "encoded_unicode_marker": true,
+    "status": 404,
+    "w3wp_child_process": null
+  },
+  {
+    "event_id": "IIS-005",
+    "host": "web-01",
+    "source_ip": "198.51.100.24",
+    "path_length": 120,
+    "path_traversal_pattern": false,
+    "cookieless_session_marker": false,
+    "encoded_unicode_marker": false,
+    "status": 200,
+    "w3wp_child_process": "powershell.exe"
+  },
+  {
+    "event_id": "IIS-006",
+    "host": "legacy-01",
+    "source_ip": "203.0.113.80",
+    "path_length": 980,
+    "path_traversal_pattern": false,
+    "cookieless_session_marker": true,
+    "encoded_unicode_marker": true,
+    "status": 500,
+    "w3wp_child_process": null
+  },
+  {
+    "event_id": "IIS-007",
+    "host": "web-04",
+    "source_ip": "192.0.2.90",
+    "path_length": 2100,
+    "path_traversal_pattern": true,
+    "cookieless_session_marker": false,
+    "encoded_unicode_marker": false,
+    "status": 404,
+    "w3wp_child_process": null
+  },
+  {
+    "event_id": "IIS-008",
+    "host": "web-02",
+    "source_ip": "203.0.113.17",
+    "path_length": 105,
+    "path_traversal_pattern": false,
+    "cookieless_session_marker": false,
+    "encoded_unicode_marker": false,
+    "status": 304,
+    "w3wp_child_process": null
+  }
+]
