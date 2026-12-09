@@ -1,0 +1,108 @@
+{
+  "lab": "Day 53 - Operation NemesIIS",
+  "cve": "CVE-2026-142748",
+  "events_analyzed": 8,
+  "severity_counts": {
+    "CRITICAL": 1,
+    "HIGH": 2,
+    "MEDIUM": 3,
+    "INFO": 2
+  },
+  "alerts": [
+    {
+      "event_id": "IIS-001",
+      "host": "web-01",
+      "source_ip": "198.51.100.24",
+      "severity": "CRITICAL",
+      "indicators": [
+        "UNUSUALLY_LONG_URL_PATH",
+        "PATH_TRAVERSAL_STYLE_PATH",
+        "COOKIELESS_SESSION_MARKER",
+        "ENCODED_UNICODE_MARKER",
+        "IIS_WORKER_CHILD_PROCESS"
+      ],
+      "triage": "URGENT_ENDPOINT_AND_PATCH_REVIEW",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    },
+    {
+      "event_id": "IIS-002",
+      "host": "web-01",
+      "source_ip": "198.51.100.24",
+      "severity": "HIGH",
+      "indicators": [
+        "UNUSUALLY_LONG_URL_PATH",
+        "PATH_TRAVERSAL_STYLE_PATH",
+        "COOKIELESS_SESSION_MARKER"
+      ],
+      "triage": "INVESTIGATE_AND_CORRELATE",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    },
+    {
+      "event_id": "IIS-003",
+      "host": "web-02",
+      "source_ip": "203.0.113.17",
+      "severity": "INFO",
+      "indicators": [],
+      "triage": "BASELINE_OR_MONITOR",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    },
+    {
+      "event_id": "IIS-004",
+      "host": "web-03",
+      "source_ip": "192.0.2.44",
+      "severity": "HIGH",
+      "indicators": [
+        "UNUSUALLY_LONG_URL_PATH",
+        "PATH_TRAVERSAL_STYLE_PATH",
+        "ENCODED_UNICODE_MARKER"
+      ],
+      "triage": "INVESTIGATE_AND_CORRELATE",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    },
+    {
+      "event_id": "IIS-005",
+      "host": "web-01",
+      "source_ip": "198.51.100.24",
+      "severity": "MEDIUM",
+      "indicators": [
+        "IIS_WORKER_CHILD_PROCESS"
+      ],
+      "triage": "INVESTIGATE_AND_CORRELATE",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    },
+    {
+      "event_id": "IIS-006",
+      "host": "legacy-01",
+      "source_ip": "203.0.113.80",
+      "severity": "MEDIUM",
+      "indicators": [
+        "COOKIELESS_SESSION_MARKER",
+        "ENCODED_UNICODE_MARKER"
+      ],
+      "triage": "INVESTIGATE_AND_CORRELATE",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    },
+    {
+      "event_id": "IIS-007",
+      "host": "web-04",
+      "source_ip": "192.0.2.90",
+      "severity": "MEDIUM",
+      "indicators": [
+        "UNUSUALLY_LONG_URL_PATH",
+        "PATH_TRAVERSAL_STYLE_PATH"
+      ],
+      "triage": "INVESTIGATE_AND_CORRELATE",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    },
+    {
+      "event_id": "IIS-008",
+      "host": "web-02",
+      "source_ip": "203.0.113.17",
+      "severity": "INFO",
+      "indicators": [],
+      "triage": "BASELINE_OR_MONITOR",
+      "disclaimer": "Heuristic alert; not proof of exploitation."
+    }
+  ],
+  "scope": "Synthetic IIS telemetry only; no network requests or exploit code."
+}\n
