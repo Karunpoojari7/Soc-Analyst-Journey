@@ -1,0 +1,28 @@
+Events analyzed: 8 Severity counts: {'CRITICAL': 1, 'HIGH': 2, 'MEDIUM': 3, 'INFO': 2}
+IIS-001 CRITICAL UNUSUALLY_LONG_URL_PATH,PATH_TRAVERSAL_STYLE_PATH,COOKIELESS_SESSION_MARKER,ENCODED_UNICODE_MARKER,IIS_WORKER_CHILD_PROCESS
+IIS-002 HIGH UNUSUALLY_LONG_URL_PATH,PATH_TRAVERSAL_STYLE_PATH,COOKIELESS_SESSION_MARKER
+IIS-004 HIGH UNUSUALLY_LONG_URL_PATH,PATH_TRAVERSAL_STYLE_PATH,ENCODED_UNICODE_MARKER
+IIS-005 MEDIUM IIS_WORKER_CHILD_PROCESS
+IIS-006 MEDIUM COOKIELESS_SESSION_MARKER,ENCODED_UNICODE_MARKER
+IIS-007 MEDIUM UNUSUALLY_LONG_URL_PATH,PATH_TRAVERSAL_STYLE_PATH
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_clean_info (test_analyzer.Tests.test_clean_info) ... ok
+test_long_path (test_analyzer.Tests.test_long_path) ... ok
+test_multiple_signals_high (test_analyzer.Tests.test_multiple_signals_high) ... ok
+test_single_signal_not_critical (test_analyzer.Tests.test_single_signal_not_critical) ... ok
+test_worker_child_critical (test_analyzer.Tests.test_worker_child_critical) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
