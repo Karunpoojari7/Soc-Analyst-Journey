@@ -1,0 +1,97 @@
+{
+  "lab": "Day 54 - Operation Ivanti Aftershock",
+  "reference_cve": "CVE-2026-126124",
+  "events_analyzed": 8,
+  "severity_counts": {
+    "CRITICAL": 1,
+    "HIGH": 2,
+    "MEDIUM": 3,
+    "INFO": 2
+  },
+  "alerts": [
+    {
+      "event_id": "ITSM-001",
+      "host": "itsm-01",
+      "severity": "CRITICAL",
+      "signals": [
+        "JSON_DESERIALIZATION_ACTIVITY",
+        "UNAUTHENTICATED_POST_PATTERN",
+        "SUSPICIOUS_ITSM_CHILD_PROCESS",
+        "UNKNOWN_OUTBOUND_HTTP",
+        "PATCH_MISSING"
+      ],
+      "triage": "ISOLATE_AND_ESCALATE_FOR_VALIDATION",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "ITSM-002",
+      "host": "itsm-01",
+      "severity": "MEDIUM",
+      "signals": [
+        "SUSPICIOUS_ITSM_CHILD_PROCESS",
+        "PATCH_MISSING"
+      ],
+      "triage": "VERIFY_PATCH_AND_REVIEW_CONTEXT",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "ITSM-003",
+      "host": "itsm-02",
+      "severity": "HIGH",
+      "signals": [
+        "JSON_DESERIALIZATION_ACTIVITY",
+        "UNAUTHENTICATED_POST_PATTERN"
+      ],
+      "triage": "CORRELATE_EDR_AND_NETWORK_LOGS",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "ITSM-004",
+      "host": "itsm-03",
+      "severity": "INFO",
+      "signals": [],
+      "triage": "BASELINE_OR_MONITOR",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "ITSM-005",
+      "host": "itsm-04",
+      "severity": "MEDIUM",
+      "signals": [
+        "PATCH_MISSING"
+      ],
+      "triage": "VERIFY_PATCH_AND_REVIEW_CONTEXT",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "ITSM-006",
+      "host": "itsm-05",
+      "severity": "MEDIUM",
+      "signals": [
+        "UNKNOWN_OUTBOUND_HTTP"
+      ],
+      "triage": "VERIFY_PATCH_AND_REVIEW_CONTEXT",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "ITSM-007",
+      "host": "itsm-06",
+      "severity": "HIGH",
+      "signals": [
+        "JSON_DESERIALIZATION_ACTIVITY",
+        "UNAUTHENTICATED_POST_PATTERN"
+      ],
+      "triage": "CORRELATE_EDR_AND_NETWORK_LOGS",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "ITSM-008",
+      "host": "itsm-07",
+      "severity": "INFO",
+      "signals": [],
+      "triage": "BASELINE_OR_MONITOR",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    }
+  ],
+  "scope": "Synthetic offline telemetry only."
+}\n
