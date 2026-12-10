@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ITSM-001",
+    "host": "itsm-01",
+    "type": "http_post",
+    "deserialization": true,
+    "unauthenticated": true,
+    "parent": "IvantiITSM",
+    "child": "powershell.exe",
+    "egress": "unknown_external",
+    "patch": "missing"
+  },
+  {
+    "id": "ITSM-002",
+    "host": "itsm-01",
+    "type": "process_start",
+    "deserialization": false,
+    "unauthenticated": false,
+    "parent": "IvantiITSM",
+    "child": "cmd.exe",
+    "egress": null,
+    "patch": "missing"
+  },
+  {
+    "id": "ITSM-003",
+    "host": "itsm-02",
+    "type": "http_post",
+    "deserialization": true,
+    "unauthenticated": true,
+    "parent": null,
+    "child": null,
+    "egress": null,
+    "patch": "unknown"
+  },
+  {
+    "id": "ITSM-004",
+    "host": "itsm-03",
+    "type": "http_post",
+    "deserialization": false,
+    "unauthenticated": false,
+    "parent": null,
+    "child": null,
+    "egress": null,
+    "patch": "installed"
+  },
+  {
+    "id": "ITSM-005",
+    "host": "itsm-04",
+    "type": "process_start",
+    "deserialization": false,
+    "unauthenticated": false,
+    "parent": "IvantiITSM",
+    "child": "w3wp.exe",
+    "egress": null,
+    "patch": "missing"
+  },
+  {
+    "id": "ITSM-006",
+    "host": "itsm-05",
+    "type": "network",
+    "deserialization": false,
+    "unauthenticated": false,
+    "parent": "IvantiITSM",
+    "child": null,
+    "egress": "unknown_external",
+    "patch": "unknown"
+  },
+  {
+    "id": "ITSM-007",
+    "host": "itsm-06",
+    "type": "http_post",
+    "deserialization": true,
+    "unauthenticated": true,
+    "parent": null,
+    "child": null,
+    "egress": null,
+    "patch": "installed"
+  },
+  {
+    "id": "ITSM-008",
+    "host": "itsm-07",
+    "type": "health_check",
+    "deserialization": false,
+    "unauthenticated": false,
+    "parent": null,
+    "child": null,
+    "egress": null,
+    "patch": "installed"
+  }
+]
