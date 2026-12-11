@@ -1,0 +1,99 @@
+{
+  "lab": "Day 55 - Operation SAML Shadow",
+  "reference": "CVE-2026-0342",
+  "events_analyzed": 8,
+  "severity_counts": {
+    "CRITICAL": 2,
+    "HIGH": 1,
+    "MEDIUM": 2,
+    "INFO": 3
+  },
+  "alerts": [
+    {
+      "event_id": "PAN-001",
+      "device": "pa-edge-01",
+      "severity": "MEDIUM",
+      "signals": [
+        "SAML_SIGNATURE_VALIDATION_FAILURE"
+      ],
+      "recommended_action": "REVIEW_SAML_IDP_SIGNATURE_AND_AUTHENTICATION_LOGS",
+      "source": "198.51.100.24",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "PAN-002",
+      "device": "pa-edge-02",
+      "severity": "CRITICAL",
+      "signals": [
+        "SAML_SIGNATURE_NOT_VERIFIED",
+        "UNEXPECTED_FIREWALL_INTERNAL_REQUEST"
+      ],
+      "recommended_action": "ESCALATE_AND_VALIDATE_DEVICE_AND_INTERNAL_REQUEST_ACTIVITY",
+      "source": "203.0.113.77",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "PAN-003",
+      "device": "pa-edge-03",
+      "severity": "CRITICAL",
+      "signals": [
+        "SAML_SIGNATURE_NOT_VERIFIED",
+        "UNEXPECTED_FIREWALL_INTERNAL_REQUEST",
+        "FIREWALL_REBOOT_OR_HEALTH_DISRUPTION"
+      ],
+      "recommended_action": "ESCALATE_AND_VALIDATE_DEVICE_AND_INTERNAL_REQUEST_ACTIVITY",
+      "source": "192.0.2.45",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "PAN-004",
+      "device": "pa-edge-04",
+      "severity": "HIGH",
+      "signals": [
+        "FIREWALL_REBOOT_OR_HEALTH_DISRUPTION"
+      ],
+      "recommended_action": "CORRELATE_SAML_AUTH_FIREWALL_HEALTH_AND_INTERNAL_SERVICE_LOGS",
+      "source": null,
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "PAN-005",
+      "device": "pa-edge-05",
+      "severity": "INFO",
+      "signals": [],
+      "recommended_action": "BASELINE_OR_MONITOR",
+      "source": "203.0.113.10",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "PAN-006",
+      "device": "pa-edge-06",
+      "severity": "INFO",
+      "signals": [],
+      "recommended_action": "BASELINE_OR_MONITOR",
+      "source": "203.0.113.11",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "PAN-007",
+      "device": "pa-edge-07",
+      "severity": "MEDIUM",
+      "signals": [
+        "SAML_SIGNATURE_VALIDATION_FAILURE"
+      ],
+      "recommended_action": "REVIEW_SAML_IDP_SIGNATURE_AND_AUTHENTICATION_LOGS",
+      "source": "192.0.2.81",
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    },
+    {
+      "event_id": "PAN-008",
+      "device": "pa-edge-08",
+      "severity": "INFO",
+      "signals": [],
+      "recommended_action": "BASELINE_OR_MONITOR",
+      "source": null,
+      "note": "Synthetic heuristic only; not proof of exploitation or CVE attribution."
+    }
+  ],
+  "scope": "Offline synthetic telemetry only."
+}
