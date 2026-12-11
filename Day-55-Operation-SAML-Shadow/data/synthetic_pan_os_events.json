@@ -1,0 +1,82 @@
+[
+  {
+    "id": "PAN-001",
+    "device": "pa-edge-01",
+    "kind": "saml_auth",
+    "signature": "invalid",
+    "admin_access": false,
+    "internal_request": false,
+    "reboot": false,
+    "source": "198.51.100.24"
+  },
+  {
+    "id": "PAN-002",
+    "device": "pa-edge-02",
+    "kind": "saml_auth",
+    "signature": "unverified",
+    "admin_access": false,
+    "internal_request": true,
+    "reboot": false,
+    "source": "203.0.113.77"
+  },
+  {
+    "id": "PAN-003",
+    "device": "pa-edge-03",
+    "kind": "saml_auth",
+    "signature": "unverified",
+    "admin_access": false,
+    "internal_request": true,
+    "reboot": true,
+    "source": "192.0.2.45"
+  },
+  {
+    "id": "PAN-004",
+    "device": "pa-edge-04",
+    "kind": "health",
+    "signature": "n/a",
+    "admin_access": false,
+    "internal_request": false,
+    "reboot": true,
+    "source": null
+  },
+  {
+    "id": "PAN-005",
+    "device": "pa-edge-05",
+    "kind": "admin_config",
+    "signature": "valid",
+    "admin_access": true,
+    "internal_request": false,
+    "reboot": false,
+    "source": "203.0.113.10"
+  },
+  {
+    "id": "PAN-006",
+    "device": "pa-edge-06",
+    "kind": "saml_auth",
+    "signature": "valid",
+    "admin_access": true,
+    "internal_request": false,
+    "reboot": false,
+    "source": "203.0.113.11"
+  },
+  {
+    "id": "PAN-007",
+    "device": "pa-edge-07",
+    "kind": "saml_auth",
+    "signature": "invalid",
+    "admin_access": false,
+    "internal_request": false,
+    "reboot": false,
+    "source": "192.0.2.81"
+  },
+  {
+    "id": "PAN-008",
+    "device": "pa-edge-08",
+    "kind": "health",
+    "signature": "n/a",
+    "admin_access": false,
+    "internal_request": false,
+    "reboot": false,
+    "source": null
+  }
+]
