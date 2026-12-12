@@ -1,0 +1,94 @@
+{
+  "lab": "Day 56 - Operation Vite Havoc",
+  "cve": "CVE-2026-140097",
+  "events_analyzed": 8,
+  "severity_counts": {
+    "CRITICAL": 2,
+    "HIGH": 2,
+    "MEDIUM": 3,
+    "INFO": 1
+  },
+  "alerts": [
+    {
+      "event_id": "VITE-001",
+      "host": "dev-01",
+      "severity": "MEDIUM",
+      "signals": [
+        "NETWORK_EXPOSED_VITE_DEV_SERVER"
+      ],
+      "recommended_action": "VALIDATE_VITE_EXPOSURE_AND_PROCESS_TREE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "VITE-002",
+      "host": "dev-02",
+      "severity": "MEDIUM",
+      "signals": [
+        "NODE_SPAWNING_SYSTEM_TOOL"
+      ],
+      "recommended_action": "VALIDATE_VITE_EXPOSURE_AND_PROCESS_TREE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "VITE-003",
+      "host": "dev-03",
+      "severity": "CRITICAL",
+      "signals": [
+        "NODE_SPAWNING_SYSTEM_TOOL",
+        "SUSPICIOUS_LOADER_DOWNLOAD"
+      ],
+      "recommended_action": "ISOLATE_HOST_AND_ESCALATE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "VITE-004",
+      "host": "dev-03",
+      "severity": "HIGH",
+      "signals": [
+        "UNUSUAL_DATA_STAGING"
+      ],
+      "recommended_action": "CORRELATE_PROCESS_NETWORK_AND_FILE_EVENTS",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "VITE-005",
+      "host": "win-04",
+      "severity": "HIGH",
+      "signals": [
+        "KUBERNETES_API_LOOKALIKE_BEACON"
+      ],
+      "recommended_action": "CORRELATE_PROCESS_NETWORK_AND_FILE_EVENTS",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "VITE-006",
+      "host": "win-04",
+      "severity": "CRITICAL",
+      "signals": [
+        "KUBERNETES_API_LOOKALIKE_BEACON",
+        "PROCESS_HOLLOWING_INDICATOR"
+      ],
+      "recommended_action": "ISOLATE_HOST_AND_ESCALATE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "VITE-007",
+      "host": "dev-05",
+      "severity": "MEDIUM",
+      "signals": [
+        "NETWORK_EXPOSED_VITE_DEV_SERVER"
+      ],
+      "recommended_action": "VALIDATE_VITE_EXPOSURE_AND_PROCESS_TREE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "VITE-008",
+      "host": "ws-06",
+      "severity": "INFO",
+      "signals": [],
+      "recommended_action": "BASELINE_OR_MONITOR",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    }
+  ],
+  "scope": "Offline synthetic telemetry only."
+}
