@@ -1,0 +1,7 @@
+Day 56 — five commits, exactly two files each. Run from ~/soc-analyst-journey-git. Stage exact paths only; never use git add .
+1) README.md + scripts/analyze_vite_events.py — Day 56: add Vite exploitation telemetry analyzer
+2) data/synthetic_vite_events.json + tests/test_analyzer.py — Day 56: add synthetic Vite events and tests
+3) detections/detection-rules.md + investigation/analyst-notes.md — Day 56: document Vite Havoc detection and triage
+4) reports/lab-report.md + output/alerts.json — Day 56: add Vite Havoc lab report and alerts
+5) evidence/sha256-manifest.txt + GIT-COMMIT-PLAN.txt — Day 56: add evidence hashes and commit plan
+Before pushing, inspect status, fetch origin and compare histories. Never force-push.
