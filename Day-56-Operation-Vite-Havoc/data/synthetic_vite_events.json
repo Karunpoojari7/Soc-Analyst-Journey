@@ -1,0 +1,90 @@
+[
+  {
+    "id": "VITE-001",
+    "host": "dev-01",
+    "event": "vite_dev_server_exposed",
+    "process": "node.exe",
+    "network_exposed": true,
+    "child": "none",
+    "download": "none",
+    "c2": "none",
+    "injection": false
+  },
+  {
+    "id": "VITE-002",
+    "host": "dev-02",
+    "event": "process_activity",
+    "process": "node.exe",
+    "network_exposed": true,
+    "child": "powershell.exe",
+    "download": "none",
+    "c2": "none",
+    "injection": false
+  },
+  {
+    "id": "VITE-003",
+    "host": "dev-03",
+    "event": "payload_download",
+    "process": "node.exe",
+    "network_exposed": true,
+    "child": "curl.exe",
+    "download": "cellbudget.exe",
+    "c2": "none",
+    "injection": false
+  },
+  {
+    "id": "VITE-004",
+    "host": "dev-03",
+    "event": "data_staging",
+    "process": "cellbudget.exe",
+    "network_exposed": true,
+    "child": "none",
+    "download": "battery_chemistry.tsv",
+    "c2": "none",
+    "injection": false
+  },
+  {
+    "id": "VITE-005",
+    "host": "win-04",
+    "event": "periodic_beacon",
+    "process": "HavocDemon.exe",
+    "network_exposed": false,
+    "child": "none",
+    "download": "none",
+    "c2": "kubernetes_api_lookalike",
+    "injection": false
+  },
+  {
+    "id": "VITE-006",
+    "host": "win-04",
+    "event": "process_hollowing_indicator",
+    "process": "dllhost.exe",
+    "network_exposed": false,
+    "child": "none",
+    "download": "shell.dll",
+    "c2": "kubernetes_api_lookalike",
+    "injection": true
+  },
+  {
+    "id": "VITE-007",
+    "host": "dev-05",
+    "event": "vite_dev_server_exposed",
+    "process": "node.exe",
+    "network_exposed": true,
+    "child": "none",
+    "download": "none",
+    "c2": "none",
+    "injection": false
+  },
+  {
+    "id": "VITE-008",
+    "host": "ws-06",
+    "event": "normal_build",
+    "process": "node.exe",
+    "network_exposed": false,
+    "child": "none",
+    "download": "none",
+    "c2": "none",
+    "injection": false
+  }
+]
