@@ -1,0 +1,7 @@
+Day 57 — Five commits, exactly two files each. Run from SOC repository root. Stage exact paths only; never use git add . or git add -A.
+1) README.md + scripts/analyze_events.py — Day 57: add FloodLure synthetic event analyzer
+2) data/synthetic_events.json + tests/test_analyzer.py — Day 57: add synthetic phishing telemetry and tests
+3) detections/detection-rules.md + investigation/analyst-notes.md — Day 57: document StormBamboo detection and triage
+4) reports/lab-report.md + output/alerts.json — Day 57: add FloodLure report and alert output
+5) evidence/README.txt + evidence/sha256-manifest.txt — Day 57: add synthetic evidence note and hashes
+Before pushing, inspect status, fetch origin and compare histories. Never force-push.
