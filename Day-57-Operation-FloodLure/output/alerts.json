@@ -1,0 +1,92 @@
+{
+  "lab": "Day 57 - Operation FloodLure",
+  "events_analyzed": 8,
+  "severity_counts": {
+    "CRITICAL": 1,
+    "HIGH": 3,
+    "MEDIUM": 2,
+    "INFO": 2
+  },
+  "alerts": [
+    {
+      "event_id": "FL-001",
+      "source": "email",
+      "severity": "MEDIUM",
+      "signals": [
+        "DISASTER_THEMED_URGENT_LURE",
+        "SUSPICIOUS_TRUSTED_SENDER_CONTEXT"
+      ],
+      "recommended_action": "REVIEW_EMAIL_AND_ARCHIVE_CHAIN",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "FL-002",
+      "source": "proxy",
+      "severity": "MEDIUM",
+      "signals": [
+        "NESTED_ARCHIVE_CHAIN"
+      ],
+      "recommended_action": "REVIEW_EMAIL_AND_ARCHIVE_CHAIN",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "FL-003",
+      "source": "endpoint",
+      "severity": "HIGH",
+      "signals": [
+        "NESTED_ARCHIVE_CHAIN",
+        "DLL_LOADER_INDICATOR"
+      ],
+      "recommended_action": "PRESERVE_ENDPOINT_EVIDENCE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "FL-004",
+      "source": "endpoint",
+      "severity": "HIGH",
+      "signals": [
+        "DLL_LOADER_INDICATOR"
+      ],
+      "recommended_action": "PRESERVE_ENDPOINT_EVIDENCE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "FL-005",
+      "source": "network",
+      "severity": "CRITICAL",
+      "signals": [
+        "SLIVER_IMPLANT_INDICATOR",
+        "PERIODIC_OUTBOUND_BEACON"
+      ],
+      "recommended_action": "ISOLATE_AND_ESCALATE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "FL-006",
+      "source": "email",
+      "severity": "INFO",
+      "signals": [],
+      "recommended_action": "BASELINE_OR_MONITOR",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "FL-007",
+      "source": "endpoint",
+      "severity": "HIGH",
+      "signals": [
+        "OLE_EXTRACTION_INDICATOR"
+      ],
+      "recommended_action": "PRESERVE_ENDPOINT_EVIDENCE",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    },
+    {
+      "event_id": "FL-008",
+      "source": "network",
+      "severity": "INFO",
+      "signals": [],
+      "recommended_action": "BASELINE_OR_MONITOR",
+      "note": "Synthetic heuristic only; not proof of compromise."
+    }
+  ],
+  "scope": "Offline synthetic telemetry only."
+}
