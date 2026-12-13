@@ -1,0 +1,74 @@
+[
+  {
+    "id": "FL-001",
+    "source": "email",
+    "theme": "urgent_flood_casualty_request",
+    "sender": "compromised_trusted_account",
+    "archive": "none",
+    "execution": "none",
+    "beacon": false
+  },
+  {
+    "id": "FL-002",
+    "source": "proxy",
+    "theme": "none",
+    "sender": "unknown",
+    "archive": "tar_gz_to_zip",
+    "execution": "none",
+    "beacon": false
+  },
+  {
+    "id": "FL-003",
+    "source": "endpoint",
+    "theme": "none",
+    "sender": "unknown",
+    "archive": "tar_gz_to_zip",
+    "execution": "dll_loader",
+    "beacon": false
+  },
+  {
+    "id": "FL-004",
+    "source": "endpoint",
+    "theme": "none",
+    "sender": "unknown",
+    "archive": "none",
+    "execution": "headache_loader",
+    "beacon": false
+  },
+  {
+    "id": "FL-005",
+    "source": "network",
+    "theme": "none",
+    "sender": "unknown",
+    "archive": "none",
+    "execution": "sliver_indicator",
+    "beacon": true
+  },
+  {
+    "id": "FL-006",
+    "source": "email",
+    "theme": "routine_update",
+    "sender": "known_sender",
+    "archive": "none",
+    "execution": "none",
+    "beacon": false
+  },
+  {
+    "id": "FL-007",
+    "source": "endpoint",
+    "theme": "none",
+    "sender": "unknown",
+    "archive": "word_ole",
+    "execution": "ole_extraction",
+    "beacon": false
+  },
+  {
+    "id": "FL-008",
+    "source": "network",
+    "theme": "none",
+    "sender": "unknown",
+    "archive": "none",
+    "execution": "none",
+    "beacon": false
+  }
+]
