@@ -1,0 +1,27 @@
+DAY 58 — FIVE COMMITS, TWO FILES PER COMMIT
+Run from repository root: ~/soc-analyst-journey-git
+Stage only the exact paths below. Do not use git add .
+
+1) git add Day-58-Operation-MiCollab-Lockdown/README.md Day-58-Operation-MiCollab-Lockdown/scripts/analyze_events.py
+   git diff --cached --check
+   git commit -m "Day 58: add MiCollab defensive telemetry analyzer"
+
+2) git add Day-58-Operation-MiCollab-Lockdown/data/synthetic_events.json Day-58-Operation-MiCollab-Lockdown/tests/test_analyzer.py
+   git diff --cached --check
+   git commit -m "Day 58: add synthetic MiCollab events and tests"
+
+3) git add Day-58-Operation-MiCollab-Lockdown/detections/detection-rules.md Day-58-Operation-MiCollab-Lockdown/investigation/analyst-notes.md
+   git diff --cached --check
+   git commit -m "Day 58: document MiCollab detection and triage"
+
+4) git add Day-58-Operation-MiCollab-Lockdown/output/alerts.json Day-58-Operation-MiCollab-Lockdown/reports/lab-report.md
+   git diff --cached --check
+   git commit -m "Day 58: add MiCollab lab report and alerts"
+
+5) git add Day-58-Operation-MiCollab-Lockdown/evidence/sha256-manifest.txt Day-58-Operation-MiCollab-Lockdown/GIT-COMMIT-PLAN.txt
+   git diff --cached --check
+   git commit -m "Day 58: add evidence hashes and commit plan"
+
+After commits: git status -sb && git log -5 --oneline
+Before push: git fetch origin && git status -sb
+If histories diverged, inspect first. Never force-push.
