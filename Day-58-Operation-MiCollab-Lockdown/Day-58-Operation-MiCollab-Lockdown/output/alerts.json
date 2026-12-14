@@ -1,0 +1,82 @@
+[
+  {
+    "event_id": "MC-001",
+    "timestamp": "2026-12-14T09:01:00Z",
+    "severity": "MEDIUM",
+    "rule_id": "UNTRUSTED_AWV_ACCESS",
+    "description": "AWV access from an untrusted source",
+    "source_ip": "198.51.100.23",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  },
+  {
+    "event_id": "MC-002",
+    "timestamp": "2026-12-14T09:02:00Z",
+    "severity": "MEDIUM",
+    "rule_id": "AUTH_FAILURE_BURST",
+    "description": "Repeated authentication failures",
+    "source_ip": "198.51.100.23",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  },
+  {
+    "event_id": "MC-002",
+    "timestamp": "2026-12-14T09:02:00Z",
+    "severity": "MEDIUM",
+    "rule_id": "UNTRUSTED_AWV_ACCESS",
+    "description": "AWV access from an untrusted source",
+    "source_ip": "198.51.100.23",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  },
+  {
+    "event_id": "MC-003",
+    "timestamp": "2026-12-14T09:04:00Z",
+    "severity": "MEDIUM",
+    "rule_id": "UNTRUSTED_AWV_ACCESS",
+    "description": "AWV access from an untrusted source",
+    "source_ip": "198.51.100.23",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  },
+  {
+    "event_id": "MC-003",
+    "timestamp": "2026-12-14T09:04:00Z",
+    "severity": "HIGH",
+    "rule_id": "FILE_UPLOAD_INDICATOR",
+    "description": "File upload recorded on collaboration service",
+    "source_ip": "198.51.100.23",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  },
+  {
+    "event_id": "MC-004",
+    "timestamp": "2026-12-14T09:05:00Z",
+    "severity": "HIGH",
+    "rule_id": "COMMAND_EXECUTION_INDICATOR",
+    "description": "Command-execution indicator in audit telemetry",
+    "source_ip": "local-audit",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  },
+  {
+    "event_id": "MC-005",
+    "timestamp": "2026-12-14T09:07:00Z",
+    "severity": "MEDIUM",
+    "rule_id": "SENSITIVE_DATA_ACCESS",
+    "description": "Sensitive-data access recorded",
+    "source_ip": "local-audit",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  },
+  {
+    "event_id": "MC-008",
+    "timestamp": "2026-12-14T10:30:00Z",
+    "severity": "MEDIUM",
+    "rule_id": "UNTRUSTED_AWV_ACCESS",
+    "description": "AWV access from an untrusted source",
+    "source_ip": "203.0.113.77",
+    "asset": "collab-gw-01",
+    "disposition": "REVIEW_AND_CORRELATE"
+  }
+]
