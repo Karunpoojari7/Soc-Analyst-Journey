@@ -1,0 +1,87 @@
+[
+  {
+    "event_id": "MC-001",
+    "timestamp": "2026-12-14T09:01:00Z",
+    "asset": "collab-gw-01",
+    "product": "MiCollab",
+    "component": "AWV",
+    "source_ip": "198.51.100.23",
+    "source_trust": "untrusted",
+    "event_type": "http_request",
+    "status": 401
+  },
+  {
+    "event_id": "MC-002",
+    "timestamp": "2026-12-14T09:02:00Z",
+    "asset": "collab-gw-01",
+    "product": "MiCollab",
+    "component": "AWV",
+    "source_ip": "198.51.100.23",
+    "source_trust": "untrusted",
+    "event_type": "auth_failure",
+    "failure_count": 8
+  },
+  {
+    "event_id": "MC-003",
+    "timestamp": "2026-12-14T09:04:00Z",
+    "asset": "collab-gw-01",
+    "product": "MiCollab",
+    "component": "AWV",
+    "source_ip": "198.51.100.23",
+    "source_trust": "untrusted",
+    "event_type": "file_upload"
+  },
+  {
+    "event_id": "MC-004",
+    "timestamp": "2026-12-14T09:05:00Z",
+    "asset": "collab-gw-01",
+    "product": "MiCollab",
+    "component": "system",
+    "source_ip": "local-audit",
+    "source_trust": "internal",
+    "event_type": "process_audit",
+    "command_indicator": true
+  },
+  {
+    "event_id": "MC-005",
+    "timestamp": "2026-12-14T09:07:00Z",
+    "asset": "collab-gw-01",
+    "product": "MiCollab",
+    "component": "database",
+    "source_ip": "local-audit",
+    "source_trust": "internal",
+    "event_type": "sensitive_access"
+  },
+  {
+    "event_id": "MC-006",
+    "timestamp": "2026-12-14T10:10:00Z",
+    "asset": "collab-gw-02",
+    "product": "MiCollab",
+    "component": "AWV",
+    "source_ip": "10.20.1.15",
+    "source_trust": "trusted",
+    "event_type": "http_request",
+    "status": 200
+  },
+  {
+    "event_id": "MC-007",
+    "timestamp": "2026-12-14T10:15:00Z",
+    "asset": "mivb-svi-01",
+    "product": "MiVB-SVI",
+    "component": "management",
+    "source_ip": "10.20.1.20",
+    "source_trust": "trusted",
+    "event_type": "config_change"
+  },
+  {
+    "event_id": "MC-008",
+    "timestamp": "2026-12-14T10:30:00Z",
+    "asset": "collab-gw-01",
+    "product": "MiCollab",
+    "component": "AWV",
+    "source_ip": "203.0.113.77",
+    "source_trust": "untrusted",
+    "event_type": "http_request",
+    "status": 403
+  }
+]
