@@ -1,0 +1,43 @@
+{
+  "case": "Day 59 - Operation SoftSeal",
+  "mode": "synthetic_offline_training",
+  "events_analyzed": 4,
+  "escalated_for_review": 3,
+  "results": [
+    {
+      "event_id": "SS-001",
+      "decision": "ESCALATE_FOR_REVIEW",
+      "reasons": [
+        "Review OnPremises connector use and external relay path",
+        "Mixed authentication results; validate alignment and provenance"
+      ]
+    },
+    {
+      "event_id": "SS-002",
+      "decision": "NO_RULE_MATCH_REVIEW_CONTEXT",
+      "reasons": [
+        "No heuristic matched; this is not a safety verdict"
+      ]
+    },
+    {
+      "event_id": "SS-003",
+      "decision": "ESCALATE_FOR_REVIEW",
+      "reasons": [
+        "Review OnPremises connector use and external relay path",
+        "Mixed authentication results; validate alignment and provenance"
+      ]
+    },
+    {
+      "event_id": "SS-004",
+      "decision": "ESCALATE_FOR_REVIEW",
+      "reasons": [
+        "Visible From and envelope sender domains differ"
+      ]
+    }
+  ],
+  "limitations": [
+    "Synthetic data only",
+    "Not Microsoft's detection logic",
+    "Analyst validation of connector, routing and alignment is required"
+  ]
+}
