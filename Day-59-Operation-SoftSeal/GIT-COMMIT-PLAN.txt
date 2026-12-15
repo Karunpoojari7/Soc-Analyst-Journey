@@ -1,0 +1,34 @@
+Day 59 — exactly 2 files per commit
+Run from ~/soc-analyst-journey-git after extracting the folder directly under the repo root.
+
+1)
+git add Day-59-Operation-SoftSeal/README.md Day-59-Operation-SoftSeal/scripts/analyze_events.py
+git diff --cached --check
+git commit -m "Day 59: add SoftSeal email-routing analyzer"
+
+2)
+git add Day-59-Operation-SoftSeal/data/synthetic_events.json Day-59-Operation-SoftSeal/tests/test_analyzer.py
+git diff --cached --check
+git commit -m "Day 59: add synthetic email telemetry and tests"
+
+3)
+git add Day-59-Operation-SoftSeal/detections/triage-rules.md Day-59-Operation-SoftSeal/investigation/analyst-notes.md
+git diff --cached --check
+git commit -m "Day 59: document email authentication triage"
+
+4)
+git add Day-59-Operation-SoftSeal/reports/lab-report.md Day-59-Operation-SoftSeal/output/analysis.json
+git diff --cached --check
+git commit -m "Day 59: add SoftSeal lab report and results"
+
+5)
+git add Day-59-Operation-SoftSeal/evidence/sha256-manifest.txt Day-59-Operation-SoftSeal/GIT-COMMIT-PLAN.txt
+git diff --cached --check
+git commit -m "Day 59: add evidence hashes and commit plan"
+
+After all commits:
+git status --short
+git log -5 --oneline
+git push origin main
+
+Do not use git add . or git add -A. If a command fails, stop and inspect git status --short.
