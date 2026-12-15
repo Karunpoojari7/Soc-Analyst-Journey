@@ -1,0 +1,54 @@
+[
+  {
+    "event_id": "SS-001",
+    "connector_name": "Hybrid-Inbound-01",
+    "connector_type": "OnPremises",
+    "source_ip": "198.51.100.24",
+    "visible_from_domain": "brand-a.test",
+    "envelope_from_domain": "brand-a.test",
+    "spf": "pass",
+    "dkim": "none",
+    "dmarc": "pass",
+    "arc": "pass",
+    "route": "external_vps_to_m365_to_external_recipient"
+  },
+  {
+    "event_id": "SS-002",
+    "connector_name": "Approved-Hybrid",
+    "connector_type": "OnPremises",
+    "source_ip": "198.51.100.25",
+    "visible_from_domain": "brand-b.test",
+    "envelope_from_domain": "brand-b.test",
+    "spf": "pass",
+    "dkim": "pass",
+    "dmarc": "pass",
+    "arc": "pass",
+    "route": "known_internal_hybrid_route"
+  },
+  {
+    "event_id": "SS-003",
+    "connector_name": "Unknown-Relay",
+    "connector_type": "OnPremises",
+    "source_ip": "203.0.113.77",
+    "visible_from_domain": "brand-c.test",
+    "envelope_from_domain": "brand-c.test",
+    "spf": "pass",
+    "dkim": "none",
+    "dmarc": "pass",
+    "arc": "pass",
+    "route": "unusual_external_relay"
+  },
+  {
+    "event_id": "SS-004",
+    "connector_name": "Direct-MX",
+    "connector_type": "Internet",
+    "source_ip": "203.0.113.88",
+    "visible_from_domain": "vendor.test",
+    "envelope_from_domain": "mailer.vendor.test",
+    "spf": "fail",
+    "dkim": "fail",
+    "dmarc": "fail",
+    "arc": "none",
+    "route": "direct_inbound"
+  }
+]
