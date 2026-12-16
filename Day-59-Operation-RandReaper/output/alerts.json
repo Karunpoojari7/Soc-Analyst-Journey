@@ -1,0 +1,83 @@
+{
+  "case": "Day 59 - Operation RandReaper",
+  "input_event_count": 8,
+  "alert_count": 5,
+  "alerts": [
+    {
+      "alert_id": "RR-ALERT-001",
+      "event_id": "RR-002",
+      "host": "WS-TRAIN-01",
+      "severity": "HIGH",
+      "title": "Unsigned boot component observed",
+      "evidence": {
+        "event_id": "RR-002",
+        "timestamp": "2026-12-16T09:14:00Z",
+        "host": "WS-TRAIN-01",
+        "event_type": "unsigned_boot_component_observed",
+        "signature": "unsigned"
+      },
+      "recommendation": "Preserve evidence, validate authorised changes, and follow the incident-response plan."
+    },
+    {
+      "alert_id": "RR-ALERT-002",
+      "event_id": "RR-003",
+      "host": "WS-TRAIN-01",
+      "severity": "CRITICAL",
+      "title": "Unexpected EFI boot-file change attempt",
+      "evidence": {
+        "event_id": "RR-003",
+        "timestamp": "2026-12-16T09:15:00Z",
+        "host": "WS-TRAIN-01",
+        "event_type": "efi_boot_file_change_attempt",
+        "result": "blocked_by_policy"
+      },
+      "recommendation": "Preserve evidence, validate authorised changes, and follow the incident-response plan."
+    },
+    {
+      "alert_id": "RR-ALERT-003",
+      "event_id": "RR-004",
+      "host": "WS-TRAIN-01",
+      "severity": "CRITICAL",
+      "title": "Secure Boot state changed",
+      "evidence": {
+        "event_id": "RR-004",
+        "timestamp": "2026-12-16T09:16:00Z",
+        "host": "WS-TRAIN-01",
+        "event_type": "secure_boot_state_change",
+        "from": "enabled",
+        "to": "disabled"
+      },
+      "recommendation": "Preserve evidence, validate authorised changes, and follow the incident-response plan."
+    },
+    {
+      "alert_id": "RR-ALERT-004",
+      "event_id": "RR-005",
+      "host": "WS-TRAIN-01",
+      "severity": "CRITICAL",
+      "title": "Potential disk-wipe behaviour",
+      "evidence": {
+        "event_id": "RR-005",
+        "timestamp": "2026-12-16T09:18:00Z",
+        "host": "WS-TRAIN-01",
+        "event_type": "disk_wipe_behavior_indicator",
+        "target_scope": "multiple_block_devices"
+      },
+      "recommendation": "Preserve evidence, validate authorised changes, and follow the incident-response plan."
+    },
+    {
+      "alert_id": "RR-ALERT-005",
+      "event_id": "RR-007",
+      "host": "WS-TRAIN-02",
+      "severity": "HIGH",
+      "title": "Legacy BIOS MBR modification attempt",
+      "evidence": {
+        "event_id": "RR-007",
+        "timestamp": "2026-12-16T09:24:00Z",
+        "host": "WS-TRAIN-02",
+        "event_type": "mbr_modification_attempt",
+        "result": "blocked_by_control"
+      },
+      "recommendation": "Preserve evidence, validate authorised changes, and follow the incident-response plan."
+    }
+  ]
+}
