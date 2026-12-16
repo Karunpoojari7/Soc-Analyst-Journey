@@ -1,0 +1,60 @@
+[
+  {
+    "event_id": "RR-001",
+    "timestamp": "2026-12-16T09:10:00Z",
+    "host": "WS-TRAIN-01",
+    "event_type": "firmware_inventory",
+    "firmware_mode": "UEFI",
+    "secure_boot": "enabled"
+  },
+  {
+    "event_id": "RR-002",
+    "timestamp": "2026-12-16T09:14:00Z",
+    "host": "WS-TRAIN-01",
+    "event_type": "unsigned_boot_component_observed",
+    "signature": "unsigned"
+  },
+  {
+    "event_id": "RR-003",
+    "timestamp": "2026-12-16T09:15:00Z",
+    "host": "WS-TRAIN-01",
+    "event_type": "efi_boot_file_change_attempt",
+    "result": "blocked_by_policy"
+  },
+  {
+    "event_id": "RR-004",
+    "timestamp": "2026-12-16T09:16:00Z",
+    "host": "WS-TRAIN-01",
+    "event_type": "secure_boot_state_change",
+    "from": "enabled",
+    "to": "disabled"
+  },
+  {
+    "event_id": "RR-005",
+    "timestamp": "2026-12-16T09:18:00Z",
+    "host": "WS-TRAIN-01",
+    "event_type": "disk_wipe_behavior_indicator",
+    "target_scope": "multiple_block_devices"
+  },
+  {
+    "event_id": "RR-006",
+    "timestamp": "2026-12-16T09:22:00Z",
+    "host": "WS-TRAIN-02",
+    "event_type": "firmware_inventory",
+    "firmware_mode": "Legacy BIOS"
+  },
+  {
+    "event_id": "RR-007",
+    "timestamp": "2026-12-16T09:24:00Z",
+    "host": "WS-TRAIN-02",
+    "event_type": "mbr_modification_attempt",
+    "result": "blocked_by_control"
+  },
+  {
+    "event_id": "RR-008",
+    "timestamp": "2026-12-16T09:30:00Z",
+    "host": "WS-TRAIN-01",
+    "event_type": "recovery_backup_check",
+    "offline_backup": "available"
+  }
+]
