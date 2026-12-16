@@ -1,0 +1,13 @@
+# Five commits — two files per commit
+Run from the repository root. Stage only the exact paths below; do not use `git add .`.
+
+1. README.md + scripts/analyze_events.py
+   Day 59: add RandReaper defensive telemetry analyzer
+2. data/synthetic_events.json + tests/test_analyzer.py
+   Day 59: add synthetic firmware events and tests
+3. detections/detection-rules.md + investigation/analyst-notes.md
+   Day 59: document UEFI wiper detection and triage
+4. reports/lab-report.md + output/alerts.json
+   Day 59: add RandReaper lab report and alert output
+5. evidence/sha256-manifest.txt + GIT-COMMIT-PLAN.txt
+   Day 59: add evidence hashes and commit plan
