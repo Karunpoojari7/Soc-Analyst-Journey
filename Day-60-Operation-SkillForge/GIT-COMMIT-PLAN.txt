@@ -1,0 +1,8 @@
+# Git Commit Plan — 5 commits, 2 files each
+Run from repository root. Stage only the exact paths listed.
+1. README.md + scripts/analyze_events.py — Day 60: add SkillForge SOC event analyzer
+2. data/synthetic_events.json + tests/test_analyzer.py — Day 60: add synthetic SOC events and tests
+3. detections/detection-rules.md + investigation/analyst-notes.md — Day 60: document SOC triage rules and workflow
+4. reports/lab-report.md + output/alerts.json — Day 60: add SkillForge lab report and alert output
+5. evidence/sha256-manifest.txt + GIT-COMMIT-PLAN.txt — Day 60: add evidence hashes and commit plan
+Do not use `git add .` or `git add -A`.
