@@ -1,0 +1,8 @@
+[
+ {"id":"SF-001","time":"2026-12-17T08:00:00Z","host":"WS-01","type":"successful_login","user":"analyst1","source_ip":"192.0.2.10","context":"usual_workstation"},
+ {"id":"SF-002","time":"2026-12-17T08:05:00Z","host":"WS-02","type":"repeated_failed_logins","user":"employee2","source_ip":"198.51.100.77","count":12,"window_minutes":4},
+ {"id":"SF-003","time":"2026-12-17T08:12:00Z","host":"WS-02","type":"successful_login_after_failures","user":"employee2","source_ip":"198.51.100.77"},
+ {"id":"SF-004","time":"2026-12-17T08:20:00Z","host":"SRV-01","type":"suspicious_powershell","user":"svc-backup","detail":"encoded_command_indicator"},
+ {"id":"SF-005","time":"2026-12-17T08:30:00Z","host":"WS-03","type":"approved_software_update","user":"it-admin","change_ticket":"CHG-1042"},
+ {"id":"SF-006","time":"2026-12-17T08:40:00Z","host":"WS-04","type":"outbound_connection_anomaly","destination":"203.0.113.55","bytes_out":85000000,"period_minutes":3}
+]
