@@ -1,0 +1,74 @@
+{
+  "lab": "Day 60 - Operation SkillForge",
+  "events_analysed": 6,
+  "alerts_generated": 4,
+  "alerts": [
+    {
+      "alert_id": "SF-ALERT-001",
+      "event_id": "SF-002",
+      "host": "WS-02",
+      "severity": "HIGH",
+      "title": "Repeated authentication failures",
+      "event": {
+        "id": "SF-002",
+        "time": "2026-12-17T08:05:00Z",
+        "host": "WS-02",
+        "type": "repeated_failed_logins",
+        "user": "employee2",
+        "source_ip": "198.51.100.77",
+        "count": 12,
+        "window_minutes": 4
+      },
+      "next_step": "Validate context, correlate related events, and document the decision."
+    },
+    {
+      "alert_id": "SF-ALERT-002",
+      "event_id": "SF-003",
+      "host": "WS-02",
+      "severity": "HIGH",
+      "title": "Successful login after repeated failures",
+      "event": {
+        "id": "SF-003",
+        "time": "2026-12-17T08:12:00Z",
+        "host": "WS-02",
+        "type": "successful_login_after_failures",
+        "user": "employee2",
+        "source_ip": "198.51.100.77"
+      },
+      "next_step": "Validate context, correlate related events, and document the decision."
+    },
+    {
+      "alert_id": "SF-ALERT-003",
+      "event_id": "SF-004",
+      "host": "SRV-01",
+      "severity": "HIGH",
+      "title": "Suspicious PowerShell execution indicator",
+      "event": {
+        "id": "SF-004",
+        "time": "2026-12-17T08:20:00Z",
+        "host": "SRV-01",
+        "type": "suspicious_powershell",
+        "user": "svc-backup",
+        "detail": "encoded_command_indicator"
+      },
+      "next_step": "Validate context, correlate related events, and document the decision."
+    },
+    {
+      "alert_id": "SF-ALERT-004",
+      "event_id": "SF-006",
+      "host": "WS-04",
+      "severity": "MEDIUM",
+      "title": "Unusual outbound data transfer",
+      "event": {
+        "id": "SF-006",
+        "time": "2026-12-17T08:40:00Z",
+        "host": "WS-04",
+        "type": "outbound_connection_anomaly",
+        "destination": "203.0.113.55",
+        "bytes_out": 85000000,
+        "period_minutes": 3
+      },
+      "next_step": "Validate context, correlate related events, and document the decision."
+    }
+  ]
+}
