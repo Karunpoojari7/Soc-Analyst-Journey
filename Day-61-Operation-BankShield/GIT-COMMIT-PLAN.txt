@@ -1,0 +1,7 @@
+# Five commits — exactly two files each
+1. README.md + scripts/analyze_events.py
+2. data/synthetic_transactions.json + tests/test_analyzer.py
+3. detections/detection-rules.md + investigation/analyst-notes.md
+4. reports/lab-report.md + output/alerts.json
+5. evidence/sha256-manifest.txt + GIT-COMMIT-PLAN.txt
+Stage only the exact paths. Never use git add .
