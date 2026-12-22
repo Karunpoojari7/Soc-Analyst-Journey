@@ -1,0 +1,57 @@
+[
+  {
+    "event_id": "BS-001",
+    "rule": "HIGH_VALUE_TRANSFER",
+    "severity": "HIGH"
+  },
+  {
+    "event_id": "BS-002",
+    "rule": "HIGH_VALUE_TRANSFER",
+    "severity": "HIGH"
+  },
+  {
+    "event_id": "BS-002",
+    "rule": "MAKER_CHECKER_SEPARATION",
+    "severity": "CRITICAL"
+  },
+  {
+    "event_id": "BS-003",
+    "rule": "HIGH_VALUE_TRANSFER",
+    "severity": "HIGH"
+  },
+  {
+    "event_id": "BS-003",
+    "rule": "OTP_CONTROL_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "event_id": "BS-003",
+    "rule": "MAKER_CHECKER_SEPARATION",
+    "severity": "CRITICAL"
+  },
+  {
+    "event_id": "BS-004",
+    "rule": "HIGH_VALUE_TRANSFER",
+    "severity": "HIGH"
+  },
+  {
+    "event_id": "BS-004",
+    "rule": "OTP_CONTROL_ANOMALY",
+    "severity": "CRITICAL"
+  },
+  {
+    "event_id": "BS-008",
+    "rule": "HIGH_VALUE_TRANSFER",
+    "severity": "HIGH"
+  },
+  {
+    "source_account": "CORP-001",
+    "rule": "RAPID_TRANSFER_BURST",
+    "severity": "HIGH"
+  },
+  {
+    "source_account": "CORP-001",
+    "rule": "BENEFICIARY_FAN_OUT",
+    "severity": "HIGH"
+  }
+]
