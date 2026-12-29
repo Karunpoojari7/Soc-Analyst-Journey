@@ -1,0 +1,6 @@
+timestamp,event_type,account,source_ip,destination,details
+2026-12-29T09:00:00Z,login_success,employee01,10.0.0.15,bank-portal,Normal office login
+2026-12-29T09:04:00Z,login_failure,admin01,203.0.113.45,admin-portal,Invalid password
+2026-12-29T09:05:00Z,login_success,admin01,203.0.113.45,admin-portal,Successful login after failures
+2026-12-29T09:07:00Z,file_access,admin01,203.0.113.45,customer-records,Large record access request
+2026-12-29T09:08:00Z,outbound_connection,admin01,203.0.113.45,198.51.100.25,Unusual outbound connection
